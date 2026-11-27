@@ -1,4 +1,8 @@
-# PyData-Global-2026            <img width="358" height="141" alt="image" src="https://github.com/user-attachments/assets/eccbd901-d8b3-4f48-a80b-2af47db98a97" />
+# PyData-Global-2026           
+
+<img width="358" height="141" alt="image" src="https://github.com/user-attachments/assets/eccbd901-d8b3-4f48-a80b-2af47db98a97" />
+
+
 
 This repository contains the code, slide-decks, and demo files used in my PyData Global 2026pydata 2026
 talk:
