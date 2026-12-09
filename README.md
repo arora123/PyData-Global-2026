@@ -9,10 +9,38 @@ talk:
 
 *“Images Are Data: From Nuclei to Any Domain, A scikit-image Segmentation Playbook.”*
 
+Tutorial resources | 9th Dec 2026
+
+The tutorial demonstrates how digital images can be represented, manipulated and analysed using Python's scientific computing ecosystem. Starting with image handling and numerical operations, it progresses to image-processing techniques using scikit-image and concludes with a practical nuclei segmentation case study.
+
+The emphasis is on understanding the underlying operations, visualising intermediate results and building an end-to-end image-processing workflow.
+
+**Learning Objectives**
+
+By working through the notebooks, you will explore how to:
+
+- Represent and manipulate images as NumPy arrays.
+
+- Inspect image dimensions, channels, intensity values, mathematical operations & covolution filters.
+
+- Visualise images and intermediate processing results using scikit_image.
+
+- Apply filtering and other image-processing operations.
+
+- Use thresholding and morphological operations for segmentation.
+
+- Understand distance transforms and watershed segmentation.
+
+- Label, visualise and measure segmented objects.
+
+- Build a practical image-processing pipeline using Python.
+  
+- End-to-End Nucei Image Segmentation Case Study
+
 📦 Requirements
 
     # Basic Python Data Tools
-pip install numpy pandas matplotlib
+pip install numpy scipy pandas matplotlib 
 
     # Update pip
 python -m pip install -U pip
@@ -22,6 +50,10 @@ python -m pip install -U scikit-image
 
     # For Example Data Sets
 python -m pip install -U scikit-image[data]
+
+**Acknowledgements**
+
+Thank you to the PyData Global 2026 organisers and participants for the opportunity to share this tutorial and learn with the Python community.
  
 
 📚 About the Speaker
